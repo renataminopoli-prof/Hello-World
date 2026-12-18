@@ -1,0 +1,18 @@
+h2 {
+    color: yellow;
+}
+
+body {
+    background-color: green;
+    font-family: Verdana;
+    color: white;
+    text-align: center;
+}
+
+header {
+    border-bottom: 1px solid grey;
+}
+
+footer {
+    border-top: 1px solid grey;
+}
